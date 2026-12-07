@@ -14,7 +14,7 @@
 
 ### Первая установка
 
-1. Скачайте архив со страницы [Releases](../../releases)
+1. Скачайте архив со страницы [Releases](../../releases).
 2. Откройте папку игры. В Steam: ПКМ по Predecessor → «Управление» → «Просмотреть локальные файлы».
 3. Перетащите папку `Predecessor` из архива прямо в открывшуюся папку игры. Должен получиться такой путь:
    `Steam\steamapps\common\Predecessor\Predecessor\Content\Localization\Game\ru-RU\Game.locres`
